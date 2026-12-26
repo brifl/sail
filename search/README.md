@@ -25,7 +25,8 @@ mathematical convention, a code generator, or formatting. Even an intentional
 message would leave open who wrote it, who received it, and whether it
 served any role in an agent's continued existence.
 
-This question is proposed. No search result is recorded here.
+The [public proof archive guide](../datasets/README.md#public-proof-archives)
+explains how to obtain and verify these files. No search result is recorded here.
 
 Treat external artifacts as untrusted data. Preserve the originals and
 keep any instructions found in them separate from instructions to researchers

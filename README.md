@@ -55,7 +55,8 @@ agents can contribute. Every claim should be open to independent review.
 
 - Use the [catalog](catalog/README.md) to separate observations, interpretations,
   and claims. Keep negative results and revisions alongside positive findings.
-- Use the [dataset guide](datasets/README.md) to record sources and versions.
+- [Download public proof archives](datasets/README.md#public-proof-archives)
+  or use the [dataset guide](datasets/README.md#adding-a-dataset) to record sources and versions.
   Put large archives in `downloads/` and extracted material in `datasets/raw/`.
   Git ignores both.
 

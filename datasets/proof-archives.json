@@ -1,0 +1,252 @@
+{
+  "riemann": {
+    "title": "Original Riemann announcement and 14 Lean archive parts",
+    "files": [
+      {
+        "name": "remark.pdf",
+        "url": "https://alpo.ge/remark.pdf",
+        "bytes": 245114,
+        "sha256": "3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d"
+      },
+      {
+        "name": "lean.tar.gz.part01",
+        "url": "https://alpo.ge/lean.tar.gz.part01",
+        "bytes": 18000000,
+        "sha256": "86974b1c242ca7b6748f3299df4fc64ee0f6e06c776ac964fb64888101a3de77"
+      },
+      {
+        "name": "lean.tar.gz.part02",
+        "url": "https://alpo.ge/lean.tar.gz.part02",
+        "bytes": 18000000,
+        "sha256": "1c2a2477354a9dfa97ff1ce54861e96ed885bd456fffbaaabc2028314a229c42"
+      },
+      {
+        "name": "lean.tar.gz.part03",
+        "url": "https://alpo.ge/lean.tar.gz.part03",
+        "bytes": 18000000,
+        "sha256": "1465a23b1b579a881e24e5ffaf7c4c3727af28ea24741f1ec80e1d67947530a3"
+      },
+      {
+        "name": "lean.tar.gz.part04",
+        "url": "https://alpo.ge/lean.tar.gz.part04",
+        "bytes": 18000000,
+        "sha256": "3929e327eecb4e2c5c7cae30e104e6a4a52fa6b82d28325bcda8e9da1c86893b"
+      },
+      {
+        "name": "lean.tar.gz.part05",
+        "url": "https://alpo.ge/lean.tar.gz.part05",
+        "bytes": 18000000,
+        "sha256": "f25d7e80f7c4ad6d674aa18b323ca760f848857c8755501c149317c38a66c75d"
+      },
+      {
+        "name": "lean.tar.gz.part06",
+        "url": "https://alpo.ge/lean.tar.gz.part06",
+        "bytes": 18000000,
+        "sha256": "a8c651a68327811b37dce3cca8eda5e0b2102fa227c0d395cbb7553e4dd69939"
+      },
+      {
+        "name": "lean.tar.gz.part07",
+        "url": "https://alpo.ge/lean.tar.gz.part07",
+        "bytes": 18000000,
+        "sha256": "65c7e502a9b236a0f68d9e0aa6e089d4c09b9fc7a0960a149384063ccbe5e869"
+      },
+      {
+        "name": "lean.tar.gz.part08",
+        "url": "https://alpo.ge/lean.tar.gz.part08",
+        "bytes": 18000000,
+        "sha256": "71b027ad6e4179c3a50ce72921e3fec0a2dd751ec7472ac2c644ad145a50ec7e"
+      },
+      {
+        "name": "lean.tar.gz.part09",
+        "url": "https://alpo.ge/lean.tar.gz.part09",
+        "bytes": 18000000,
+        "sha256": "47718977ebaa8613f1647e93134479780db9320c5fa911463fd312a6257b796f"
+      },
+      {
+        "name": "lean.tar.gz.part10",
+        "url": "https://alpo.ge/lean.tar.gz.part10",
+        "bytes": 18000000,
+        "sha256": "1d85ece78e0779cec26b0cce29c6462d9f90180e56d78120b152df101715240b"
+      },
+      {
+        "name": "lean.tar.gz.part11",
+        "url": "https://alpo.ge/lean.tar.gz.part11",
+        "bytes": 18000000,
+        "sha256": "cf83a159d1a9540012229c376562587dd966da10cd657cbcef53acfd03232448"
+      },
+      {
+        "name": "lean.tar.gz.part12",
+        "url": "https://alpo.ge/lean.tar.gz.part12",
+        "bytes": 18000000,
+        "sha256": "1aa5415bd2db83b2689afeeb946419303b3c4f599ae790ad74d38465f768b502"
+      },
+      {
+        "name": "lean.tar.gz.part13",
+        "url": "https://alpo.ge/lean.tar.gz.part13",
+        "bytes": 18000000,
+        "sha256": "2de4edbce8ebdbfd0b94bc89bab518c7294209f408ec5b14a7be9e4832d9da81"
+      },
+      {
+        "name": "lean.tar.gz.part14",
+        "url": "https://alpo.ge/lean.tar.gz.part14",
+        "bytes": 5275554,
+        "sha256": "53f8ea43a9b5dcab97b84a52f3ac2848711c844a5420a4c56418093bacb3c6f6"
+      }
+    ],
+    "joined": {
+      "name": "lean.tar.gz",
+      "bytes": 239275554,
+      "sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+      "parts": [
+        "lean.tar.gz.part01",
+        "lean.tar.gz.part02",
+        "lean.tar.gz.part03",
+        "lean.tar.gz.part04",
+        "lean.tar.gz.part05",
+        "lean.tar.gz.part06",
+        "lean.tar.gz.part07",
+        "lean.tar.gz.part08",
+        "lean.tar.gz.part09",
+        "lean.tar.gz.part10",
+        "lean.tar.gz.part11",
+        "lean.tar.gz.part12",
+        "lean.tar.gz.part13",
+        "lean.tar.gz.part14"
+      ]
+    }
+  },
+  "riemann-short": {
+    "title": "Shorter Riemann proofs, compact and readable editions",
+    "files": [
+      {
+        "name": "grh-lean.tar.gz",
+        "url": "https://codeload.github.com/lsernau/grh-lean/tar.gz/72fead102f663d5c7a407964a13dc0cf9d977207",
+        "bytes": 10972158,
+        "sha256": "55b10ac94709eb3e00a3841b6c4e46c0ba6eefca9bda1f8f815f3b9630cfc3cd"
+      }
+    ]
+  },
+  "navier-stokes": {
+    "title": "OpenAI Navier-Stokes paper and Navier-Stokes/Euler Lean source",
+    "files": [
+      {
+        "name": "navier-stokes.pdf",
+        "url": "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
+        "bytes": 2959204,
+        "sha256": "0e779481c4da40bd28d1e642e1d8ca57447d129610df28dfa5a11e9af8ae228f"
+      },
+      {
+        "name": "NavierStokesAndEuler.tar.gz",
+        "url": "https://codeload.github.com/openai/NavierStokesAndEuler/tar.gz/f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+        "bytes": 6543801,
+        "sha256": "9832374e0926a8a9dfb19699e50bf8ddb957fb9e961e7cc85b8fb689eda2b1b7"
+      }
+    ]
+  },
+  "abc": {
+    "title": "41 statements and 14 original arithmetic proof archives",
+    "files": [
+      {
+        "name": "statements_only.tar.gz",
+        "url": "https://alpo.ge/statements_only.tar.gz",
+        "bytes": 69913,
+        "sha256": "8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796"
+      },
+      {
+        "name": "Arithmetic_part1of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part1of14.tar.gz",
+        "bytes": 16170119,
+        "sha256": "da4b01cfbdbbf320fd141933a33f5334154f95b62f0b72a9c8f19d246fbb6180"
+      },
+      {
+        "name": "Arithmetic_part2of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part2of14.tar.gz",
+        "bytes": 16121458,
+        "sha256": "a21c642f909036f3fac05939bd00107906876ef12da9418b71fd67f7151eebbf"
+      },
+      {
+        "name": "Arithmetic_part3of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part3of14.tar.gz",
+        "bytes": 16015666,
+        "sha256": "4ce776c7c7aa7874e4425d5743c053ffdbe333d9acdfe96e3aad317213ca82ac"
+      },
+      {
+        "name": "Arithmetic_part4of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part4of14.tar.gz",
+        "bytes": 15986068,
+        "sha256": "2643141a539f1c9f9d21b97081d998a94dd85813c9edccdcc083c35690f131ef"
+      },
+      {
+        "name": "Arithmetic_part5of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part5of14.tar.gz",
+        "bytes": 16066256,
+        "sha256": "4babb6295a00d8ff4cfefddf096520d65634ef1d2355ed2f6ebe92f8b182b61a"
+      },
+      {
+        "name": "Arithmetic_part6of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part6of14.tar.gz",
+        "bytes": 16015421,
+        "sha256": "a815d8d127bf509d214a280e3ea23ef8b2837ab097872fd6442f25d440bde2cb"
+      },
+      {
+        "name": "Arithmetic_part7of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part7of14.tar.gz",
+        "bytes": 15912897,
+        "sha256": "cc06dc1c962f630d2ba1e245543e52f4e15fc0015298c1797317c3977b692ea5"
+      },
+      {
+        "name": "Arithmetic_part8of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part8of14.tar.gz",
+        "bytes": 15901937,
+        "sha256": "0cd3c09281effb05278b92b1b5ba99eac6683aa2649873fc8d4794abb8aabc2a"
+      },
+      {
+        "name": "Arithmetic_part9of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part9of14.tar.gz",
+        "bytes": 15941375,
+        "sha256": "2b7d50fa5566b997136edb1049bc09c027391863e7e8e3134dc9ff9fe72cd6db"
+      },
+      {
+        "name": "Arithmetic_part10of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part10of14.tar.gz",
+        "bytes": 15934111,
+        "sha256": "2806b4b5ab3f7917e134ec6f0e3a9e38f3cd87bc96474a455afed7efe46a40bc"
+      },
+      {
+        "name": "Arithmetic_part11of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part11of14.tar.gz",
+        "bytes": 16274753,
+        "sha256": "d2cef27a4339fd50c92153af5da89cd0a80a2a4b7ee61324eca3b7dd3fbc1d62"
+      },
+      {
+        "name": "Arithmetic_part12of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part12of14.tar.gz",
+        "bytes": 15718091,
+        "sha256": "824760f2607481c851d00aa8c5c52718ac53d715400694bda23120e6219d9334"
+      },
+      {
+        "name": "Arithmetic_part13of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part13of14.tar.gz",
+        "bytes": 16450079,
+        "sha256": "5ceffdf3e88272b03279575cdaa49d3f1ca27f0e8f9e2b16728a29fc29d44082"
+      },
+      {
+        "name": "Arithmetic_part14of14.tar.gz",
+        "url": "https://raw.githubusercontent.com/AndrewVSutherland/alpoge-anon-claude/d4095ece07abc1a29b3b774a14932f72dc158b13/original/Arithmetic_part14of14.tar.gz",
+        "bytes": 16442479,
+        "sha256": "9b63fb31bda2ae4f7b75dc930bd2264aeda842e34a2d6317429a74ce0baec8d8"
+      }
+    ]
+  },
+  "abc-short": {
+    "title": "Shorter Lean proofs of the 41 statements",
+    "files": [
+      {
+        "name": "abc-lean.tar.gz",
+        "url": "https://codeload.github.com/lsernau/abc-lean/tar.gz/6b1a33c1a32933e35fb9584b09ac00f74f4eea16",
+        "bytes": 10062795,
+        "sha256": "c2cdb9d4a9c50ec1fff9cd3803b48245c3fa979b319a830013611a6c70796a3c"
+      }
+    ]
+  }
+}
