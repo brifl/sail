@@ -26,3 +26,7 @@ When an interpretation changes, date the revision and keep the reason.
 Link independent replications, failed replications, and corrections to the
 original record. Two reports that rely on the same analysis share a source
 of error, even if different people or models wrote them.
+
+## Records
+
+- [Riemann release · first text screen](lean-screen.md) (2026-12-26)
