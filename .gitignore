@@ -1,3 +1,16 @@
+# SAIL local research data (see datasets/README.md)
+downloads/
+/datasets/raw/
+/datasets/processed/
+/runs/
+/scratch/
+
+# Lean and Lake build products. Keep authored .lean source trackable.
+.lake/
+*.olean
+*.olean.*
+*.ilean
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -11,7 +24,6 @@ __pycache__/
 build/
 develop-eggs/
 dist/
-downloads/
 eggs/
 .eggs/
 lib/
