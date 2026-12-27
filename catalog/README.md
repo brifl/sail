@@ -32,3 +32,4 @@ of error, even if different people or models wrote them.
 - [Riemann release · first text screen](lean-screen.md) (2026-12-26)
 - [Riemann release · where did the rows go?](riemann-names.md) (2026-12-26)
 - [What did Qwen notice in the original Lean proofs?](../experiments/qwen-lean/README.md) (2026-12-27)
+- [Predicting the next Lean name](../experiments/next-name/README.md) (2026-12-27)

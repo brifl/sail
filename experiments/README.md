@@ -9,6 +9,8 @@ completed, or independently replicated.
 
 - [What did Qwen notice in the original Lean proofs?](qwen-lean/README.md)
   tests naming and typography against controlled edits and a simple prediction rule.
+- [Predicting the next Lean name](next-name/README.md) compares original
+  spellings with invented replacements in the same proof context.
 
 ## An open question about replicators
 

@@ -52,7 +52,7 @@ class NoRedirect(request.HTTPRedirectHandler):
         return None
 
 
-def invoke(url, data):
+def post_json(url, data):
     req = request.Request(url, data=json.dumps(data).encode(),
                           headers={"Content-Type": "application/json", "User-Agent": "SAIL-Research/1.0"})
     for attempt in range(3):
@@ -65,13 +65,18 @@ def invoke(url, data):
                                 exc.code not in (429, 500, 502, 503, 504)):
                 raise
             time.sleep(2 ** (attempt + 1))
+    return result
+
+
+def invoke(url, data):
+    result = post_json(url, data)
     choice = result["choices"][0]
     return {"answer": choice["message"].get("content"), "served": result.get("model"),
             "finish": choice.get("finish_reason"), "usage": result.get("usage")}
 
 
-def api_url(endpoint):
-    url = endpoint.rstrip("/") + "/chat/completions"
+def api_url(endpoint, resource="chat/completions"):
+    url = endpoint.rstrip("/") + "/" + resource
     dest = parse.urlsplit(url)
     if dest.scheme != "https" and not (dest.scheme == "http" and dest.hostname in ("127.0.0.1", "localhost", "::1")):
         raise ValueError("Use HTTPS or a loopback endpoint")
