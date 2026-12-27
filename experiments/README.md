@@ -5,6 +5,11 @@ an individual, group, or lineage persist. A contributor should be able to
 understand a study on its own and tell whether it is proposed, underway,
 completed, or independently replicated.
 
+## Completed studies
+
+- [What did Qwen notice in the original Lean proofs?](qwen-lean/README.md)
+  tests naming and typography against controlled edits and a simple prediction rule.
+
 ## An open question about replicators
 
 A future line of work will explore replication in a separate branch of

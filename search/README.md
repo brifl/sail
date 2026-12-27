@@ -62,6 +62,9 @@ with `python -m unittest discover -s tests`.
 
 ## A blind comparison for people and local models
 
+The [first Qwen results](../experiments/qwen-lean/README.md) include both
+display orders, a check for position bias and single-passage follow-ups.
+
 Would a model consistently single out a detail that a person overlooks?
 The Riemann run creates two local files. Give reviewers only
 `runs/lean-screen/riemann/review.jsonl`. Keep `key.jsonl`, the report, and
