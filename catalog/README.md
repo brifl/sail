@@ -30,3 +30,4 @@ of error, even if different people or models wrote them.
 ## Records
 
 - [Riemann release · first text screen](lean-screen.md) (2026-12-26)
+- [Riemann release · where did the rows go?](riemann-names.md) (2026-12-26)
