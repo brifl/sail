@@ -11,6 +11,8 @@ completed, or independently replicated.
   tests naming and typography against controlled edits and a simple prediction rule.
 - [Predicting the next Lean name](next-name/README.md) compares original
   spellings with invented replacements in the same proof context.
+- [What survived the Riemann rewrites?](edition-links/README.md) traces
+  renamed passages and tests retrieval across editions.
 
 ## An open question about replicators
 

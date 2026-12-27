@@ -12,6 +12,9 @@ outside the search, and what an ordinary example would look like. Preserve
 negative results so another contributor can tell what ground has been
 covered.
 
+See [what survived the Riemann rewrites](../experiments/edition-links/README.md)
+for a comparison of the original archive with the two shorter editions.
+
 ## An open question about Lean
 
 Does the original public post announcing a proposed proof of the Riemann
