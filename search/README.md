@@ -1,5 +1,8 @@
 # Search
 
+For open-ended exploration, start with [the local Lean corpus](../docs/exploring-proofs.md).
+The source screen below is a separate study with its own selection rules.
+
 Use this directory for investigations of signals, artifacts, and behaviors
 that already exist. A search can start with a question. It need not start
 with a candidate discovery.

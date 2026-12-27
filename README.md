@@ -47,6 +47,12 @@ agency, resources, maintenance, adaptation, and inheritance fit together.
 Both are open questions. SAIL also welcomes work on physical artifacts,
 signals from space, and behavior in simulated worlds.
 
+## Explore the proof collections
+
+[Browse the Lean corpus](docs/exploring-proofs.md) to search source text,
+inspect names in context, compare file statistics, or draw repeatable
+samples. The tools work locally without building the downloaded projects.
+
 ## Contribute
 
 Bring an observation, propose an experiment, reproduce a result, or show

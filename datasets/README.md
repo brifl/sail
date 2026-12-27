@@ -27,6 +27,10 @@ builds Lean projects, or runs downloaded code.
 - Add `--verify` for an offline check. Include `--join` to require the
   assembled copy as well. A failed check returns a nonzero exit status.
 
+To extract, profile, and index the downloaded collections, run
+`python tools/prepare.py --all`. The [exploration guide](../docs/exploring-proofs.md)
+covers searches, sampling, storage, and verification.
+
 ### Why these files?
 
 The selection follows public accounts of human-directed reuse across model
